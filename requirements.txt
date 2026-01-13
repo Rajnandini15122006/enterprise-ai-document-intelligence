@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+PyPDF2
+numpy
+pandas
+scikit-learn
+faiss-cpu
+langchain
+openai
+python-multipart
+sentence-transformers
+ollama
+streamlit
+requests
